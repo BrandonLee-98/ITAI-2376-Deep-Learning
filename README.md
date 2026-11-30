@@ -40,7 +40,7 @@ An applied deep dive into **Convolutional Neural Networks (CNNs)** connecting bi
 
 ---
 
-### 3. *ScamGuard AI* — Senior Fraud Protection Assistant (`Capstone_ScamGuard_AI`)
+### 3. *ScamGuard AI* — Senior Fraud Protection Assistant ([Capstone ScamGuard AI](https://github.com/BrandonLee-98/ScamGaurd-DataProxy))
 An accessible, Streamlit-based AI security assistant designed to protect older adults from phone, SMS, and email scams through real-time message analysis and interactive training.
 
 * **Agentic Architecture:** Powered by **LangChain** (`AgentExecutor` with OpenAI `gpt-4o-mini` tool-calling) and an explicit intent router supporting **Analyze Message**, **Practice Scam Simulation**, **Verify Number/Link**, and **Report & Action Steps**.
@@ -111,6 +111,6 @@ streamlit run app.py
 
 ## 📫 Connect & Portfolio
 
-* **Main AI Course Portfolio:** [BrandonLee-98 AI Portfolio](https://github.com/BrandonLee-98)
+* **Main AI Course Portfolio:** [BrandonLee-98 AI Portfolio](https://github.com/BrandonLee-98/AI-Portfolio-Brandon-Matias/)
 * **LinkedIn:** [linkedin.com/in/brandonmatias](https://www.linkedin.com/in/brandonmatias)
 * **Email:** [bmatias98@outlook.com](mailto:bmatias98@outlook.com)
