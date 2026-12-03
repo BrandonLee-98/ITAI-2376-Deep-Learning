@@ -61,7 +61,7 @@ Brandon-Matias-Deep-Learning-ITAI2376/
 │   ├── L09_Diffusion_FashionMNIST.ipynb    # PyTorch Conditional U-Net Diffusion notebook
 │   ├── Midterm_Analysis_Report.pdf         # Architecture, training & practical analysis
 │   └── Contribution_Journal.pdf            # Engineering log & debugging documentation
-├── A03_Neural_Network_Zoo/
+├── Neural_Network_Zoo/
 │   ├── The_CNN_Eagle_Presentation.pdf      # Visual breakdown of CNN mechanics & applications
 │   └── Contribution_Journal.pdf            # Team roles & interactive demo documentation
 ├── Capstone_ScamGuard_AI/
