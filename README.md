@@ -66,7 +66,7 @@ Brandon-Matias-Deep-Learning-ITAI2376/
 │   └── Contribution_Journal.pdf            # Team roles & interactive demo documentation
 ├── Capstone_ScamGuard_AI/
 │   ├── app.py                              # Streamlit + LangChain ScamGuard application
-│   ├── ScamGuard_AI_Report.pdf             # Comprehensive Project Report
+│   ├── ScamGuard_Report.pdf             # Comprehensive Project Report
 │   ├── ScamGuard_Scenario_Library.pdf      # A library of example scenarios for ScamGaurd
 │   ├── test_scamguard.ipynb                # Colab notebook testing the application
 │   └── requirements.txt                    # Project dependencies
@@ -93,23 +93,6 @@ Brandon-Matias-Deep-Learning-ITAI2376/
 1. Open `Midterm_Diffusion_FashionMNIST/L09_Diffusion_FashionMNIST.ipynb` in **Google Colab** or a local Jupyter environment with PyTorch installed.
 2. Enable GPU acceleration (`Runtime > Change runtime type > T4 GPU`) for optimal training speed.
 3. Run cells sequentially to download Fashion-MNIST, visualize forward noise schedules, train the U-Net, and generate class-conditioned samples.
-
-### Running ScamGuard AI Locally
-```bash
-# Clone the repository
-git clone https://github.com/BrandonLee-98/Brandon-Matias-Deep-Learning-ITAI2376.git
-cd Brandon-Matias-Deep-Learning-ITAI2376/Capstone_ScamGuard_AI
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Set API keys (or enter them in the Streamlit sidebar)
-export OPENAI_API_KEY="your-openai-key"
-export TAVILY_API_KEY="your-tavily-key"
-
-# Launch the app
-streamlit run app.py
-```
 
 ---
 
