@@ -28,7 +28,7 @@ An end-to-end denoising diffusion probabilistic model (DDPM) built in **PyTorch*
 
 ---
 
-### 2. CNN Image Classifier — *The CNN Eagle* (`A03_Neural_Network_Zoo`)
+### 2. CNN Image Classifier — *The CNN Eagle* (`Neural_Network_Zoo`)
 *Team DataProxy Presentation & Interactive Model*
 
 An applied deep dive into **Convolutional Neural Networks (CNNs)** connecting biological visual acuity to hierarchical feature extraction (edges $\rightarrow$ textures $\rightarrow$ object parts).
